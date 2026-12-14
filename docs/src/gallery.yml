@@ -179,3 +179,10 @@
   thumbnail: https://raw.githubusercontent.com/supertj/youtube-monetization-by-country/main/book/thumbnail.png
   description: A close reading of an open dataset (CC BY 4.0) on how often trending YouTube channels in 50 countries show the public signals of the YouTube Partner Program. It covers how the sample was drawn, how each verdict is inferred, 95% intervals for every country, and how one scoring rule produced the bottom of the ranking. Two notebooks recompute every figure, and the numbers in their text, from the CSV when the book is built.
   tags: Data Analysis; Open Data; Statistics; Reproducible Research; Python
+
+  - title: eChem: A notebook exploration of quantum chemistry
+  url: https://kthpanor.github.io/echem/
+  repository: https://github.com/kthpanor/echem
+  thumbnail: https://github.com/kthpanor/echem/blob/master/logo.png
+  description: eChem is an open textbook on quantum chemistry and molecular spectroscopy in which every page is a Jupyter notebook. Theory is presented side by side with Python code that you can run, modify, and extend, so the equations on the page and the numbers on your screen are never far apart.
+  tags: Education; Quantum Chemistry; Molecular Spectroscopy; Interactive; Textbook; Python
