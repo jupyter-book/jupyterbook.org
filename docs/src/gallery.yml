@@ -186,3 +186,10 @@
   thumbnail: https://github.com/kthpanor/echem/blob/master/logo.png
   description: eChem is an open textbook on quantum chemistry and molecular spectroscopy in which every page is a Jupyter notebook. Theory is presented side by side with Python code that you can run, modify, and extend, so the equations on the page and the numbers on your screen are never far apart.
   tags: Education; Quantum Chemistry; Molecular Spectroscopy; Interactive; Textbook; Python
+
+- title: Rebuilding a Hyperliquid order book
+  url: https://0xarchiveio.github.io/examples/hyperliquid-order-book-replay-book/
+  repository: https://github.com/0xArchiveIO/examples/tree/main/hyperliquid-order-book-replay-book
+  thumbnail: https://raw.githubusercontent.com/0xArchiveIO/examples/main/hyperliquid-order-book-replay-book/thumbnail.png
+  description: Rebuilds one hour of the Hyperliquid BTC order book in Python from a snapshot and 4,302,699 recorded changes, applied in block and sequence order. The rebuilt book matches the 15:00 snapshot on all 60,922 orders by ID, side, price and size. The best bid and ask also match the sample's 10-second series at all 360 marks. Uses a free public Parquet sample from 0xArchive.
+  tags: Finance; Market Microstructure; Order Books; Reproducible Research; Python
